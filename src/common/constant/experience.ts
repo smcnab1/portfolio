@@ -27,7 +27,7 @@ export const EXPERIENCE: ExperienceItem[] = [
       'Led simulation-based learning and immersive education across healthcare programmes.',
       'Contributed to curriculum, assessment, quality assurance and responsible digital innovation.',
       'Led the Neurodivergent Staff Network across the university, supporting staff development and inclusive practice.',
-      'Advanced UWL mentor and assessor for academic colleagues'
+      'Advance UWL mentor and assessor for academic colleagues'
     ],
   },
   {
