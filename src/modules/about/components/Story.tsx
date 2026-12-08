@@ -9,9 +9,8 @@ const Story = () => (
   <div className='space-y-10'>
     <section className='max-w-3xl space-y-4 leading-relaxed text-neutral-800 dark:text-neutral-300'>
       <p>
-        I&apos;m a Senior Lecturer, Registered Paramedic and founder of SimHQ.
-        My work connects frontline clinical practice, healthcare simulation,
-        education and software development.
+        I&apos;m a Registered Paramedic, simulation and immersive technology specialist, and founder of SimHQ. 
+        My work brings together healthcare, education, software development and applied AI.
       </p>
       <p>
         I use that combination to design useful learning experiences and build

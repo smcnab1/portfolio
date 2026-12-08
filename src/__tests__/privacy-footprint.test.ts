@@ -35,7 +35,6 @@ describe('privacy-focused public profile', () => {
   it('retains the professional identity and selected projects', () => {
     const publicProfile = publicProfileFiles.join('\n');
 
-    expect(publicProfile).toContain('Senior Lecturer');
     expect(publicProfile).toContain('Registered Paramedic');
     expect(EXPERIENCE).toHaveLength(7);
     expect(PROJECTS.filter((project) => project.isShow)).toHaveLength(8);
