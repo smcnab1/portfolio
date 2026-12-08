@@ -22,10 +22,12 @@ export const EXPERIENCE: ExperienceItem[] = [
   {
     title: 'Senior Lecturer – Simulation & Immersive Technologies',
     organisation: 'University of West London',
-    dates: 'September 2025 – present',
+    dates: 'September 2025 – December 2026',
     responsibilities: [
-      'Lead simulation-based learning and immersive education across healthcare programmes.',
-      'Contribute to curriculum, assessment, quality assurance and responsible digital innovation.',
+      'Led simulation-based learning and immersive education across healthcare programmes.',
+      'Contributed to curriculum, assessment, quality assurance and responsible digital innovation.',
+      'Led the Neurodivergent Staff Network across the university, supporting staff development and inclusive practice.',
+      'Advanced UWL mentor and assessor for academic colleagues'
     ],
   },
   {
@@ -78,7 +80,5 @@ export const EXPERIENCE: ExperienceItem[] = [
 ];
 
 export const ADDITIONAL_RESPONSIBILITIES = [
-  'Lead, Neurodivergent Staff Network at the University of West London',
-  'Advance UWL mentor and assessor for academic colleagues',
   'Article peer-review for healthcare simulation and public health journals',
 ];

@@ -9,9 +9,8 @@ const Introduction = () => (
       Hi, I&apos;m Sam McNab.
     </h1>
     <p className='max-w-3xl text-lg leading-relaxed text-neutral-800 dark:text-neutral-300'>
-      I&apos;m a Senior Lecturer, Registered Paramedic and founder of SimHQ. I
-      combine clinical practice and simulation leadership with software
-      development to make healthcare education and its operations work better.
+      I&apos;m a Registered Paramedic, simulation and immersive technology specialist, and founder of SimHQ. 
+      My work brings together healthcare, education, software development and applied AI.
     </p>
     <div className='flex flex-wrap gap-3 pt-1 text-sm font-medium'>
       <Link
